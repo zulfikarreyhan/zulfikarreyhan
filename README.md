@@ -1,10 +1,25 @@
-- 👋 Hi, I’m @zulfikarreyhan
-- 👀 I’m interested in UI/UX Designer and Back End Spesialits Python
-- 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Hi there, I'm Reyhan 👋
 
-<!---
-zulfikarreyhan/zulfikarreyhan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am an IT Project Manager & QA Engineer focused on delivering structured, on-time, and high-quality software products.
+
+🚀 What I Do
+
+Project Management: Project planning, sprint management (Agile/Scrum), cross-functional team coordination, and risk & timeline management.
+
+Quality Assurance: Test planning & test case design, manual testing, automation testing, bug tracking, and ensuring quality standards are met before release.
+
+Documentation: Writing clear Product Requirement Documents (PRD), testing documentation, and user guides.
+
+🛠️ Tools & Methodologies
+
+Project Management: Jira, Trello, Notion, Confluence, Agile / Scrum
+
+QA & Testing: Manual Testing, Automation Testing, API Testing (Postman), Regression Testing
+
+Version Control: Git, GitHub
+
+📫 Let's Connect
+
+LinkedIn: Muhammad Zulfikar R
+
+Email: zulfikar.reyhan@gmail.com
